@@ -25,9 +25,11 @@ npm run dev
 
 ## Publicar
 
-**Vercel (recomendado, funciona con repositorio privado).** En vercel.com: Add New, Project, importa `baseball5` y presiona Deploy. `vercel.json` ya tiene la configuración y cada push a `main` publica de nuevo.
+**GitHub Pages.** Dirección: https://kalashnikov404.github.io/baseball5/
 
-**GitHub Pages.** En repositorios privados requiere un plan de pago. En Settings, Pages, elige *GitHub Actions* como Source y ejecuta el flujo "Publicar en GitHub Pages" desde la pestaña Actions.
+Solo la primera vez: en Settings, Pages, elige *GitHub Actions* como Source; después, en la pestaña Actions, abre "Publicar en GitHub Pages" y presiona Run workflow. Desde ahí, cada push a `main` publica solo.
+
+**Vercel (alternativa).** Importa el repositorio en vercel.com; `vercel.json` ya tiene la configuración.
 
 ## Tecnología
 

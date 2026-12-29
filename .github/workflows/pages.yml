@@ -1,8 +1,7 @@
 name: Publicar en GitHub Pages
-# Manual hasta activar Pages. Para publicar en cada push, agrega:
-#   push:
-#     branches: [main]
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
