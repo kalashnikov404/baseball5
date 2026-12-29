@@ -115,6 +115,6 @@ const jugadores = plantilla.map((j, i) => ({ ...j, ...metales[i]! }))
 .equipo { position: absolute; font-size: min(15vw, 212px); line-height: 0.9; letter-spacing: -0.035em; }
 .titulo { margin: 0; font-size: 64px; line-height: 1.05; letter-spacing: -0.025em; }
 .pista { grid-area: 1/1; align-self: center; padding: 0 26px; font-size: 16px; font-weight: 500; white-space: nowrap; transition: opacity .25s; }
-.respaldo { background: radial-gradient(circle at 46% 40%, #fff 0, #C9BDD4 9%, #7A6886 18%, #FFB13D 23%, transparent 23.5%); }
+.respaldo { background: radial-gradient(circle at 50% 51%, #5E1A4E 0 170px, #FFB13D 173px, #E8662A 196px, #F7F2FA 200px, #9C8FA8 214px, #fff 222px, transparent 224px); }
 td { border-color: #A8660A !important; }
 </style>
